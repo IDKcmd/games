@@ -2,14 +2,34 @@
 <html>
 <head>
     <style>
-        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; }
-        iframe { width: 100vw; height: 100vh; border: none; }
+        body { 
+            background-color: #111; 
+            color: white; 
+            font-family: sans-serif; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+        .play-btn {
+            padding: 20px 40px;
+            font-size: 24px;
+            background-color: #3168f5;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .play-btn:hover { background-color: #1a4bc2; }
+        p { margin-top: 20px; color: #888; }
     </style>
 </head>
 <body>
-    <iframe src="https://games.crazygames.com/en_US/bloxdhop-io/index.html?skipPrerollFirstSession=true" 
-            allow="autoplay; fullscreen; gamepad; focus-without-user-activation *" 
-            allowfullscreen="true">
-    </iframe>
+    <a href="https://games.crazygames.com/en_US/bloxdhop-io/index.html" class="play-btn">PLAY FULLSCREEN</a>
+    <p>Clicking this opens the game in a new unblocked tab.</p>
 </body>
 </html>
